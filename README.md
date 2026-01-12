@@ -1,5 +1,5 @@
 # 🚭 Electronic Smoking Risk Assessment Framework
-### *A Novel Approach to Public Health Surveillance Through AI and Mathematical Modeling*
+### *A Dynamic Composite Risk Index for Electronic Smoking: Integrating Stochastic Differential Equations and Markov Chains for Population Health Surveillance*
 
 <div align="center">
 
